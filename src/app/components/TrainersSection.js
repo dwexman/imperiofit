@@ -29,13 +29,12 @@ const trainers = [
   {
     name: "Coach David",
     initials: "D",
-    role: "Calistenia y personalizados 1 a 1",
+    role: "Entrenamiento híbrido y personalizados 1 a 1",
     description:
-      "Preparador físico y profesor de calistenia. Combina distintas disciplinas, destacando en entrenamiento funcional, deportes colectivos y musculación.",
-    specialties: ["Calistenia", "Funcional", "Personalizados 1 a 1"],
+      "Personal trainer, certificado en entrenamiento híbrido y deportista amateur.",
+    specialties: ["Entrenamiento híbrido", "Funcional", "Personalizados 1 a 1"],
     schedule: [
       "Personalizados: horario acordado con el coach",
-      "Calistenia: 18:00",
       "Flexible: AM y PM según asignación",
     ],
   },
